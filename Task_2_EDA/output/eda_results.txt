@@ -1,0 +1,149 @@
+EXPLORATORY DATA ANALYSIS - SUPERSTORE
+
+Dataset Rows: 9994
+Dataset Columns: 22
+
+Missing Values:
+Row ID           0
+Order ID         0
+Order Date       0
+Ship Date        0
+Ship Mode        0
+Customer ID      0
+Customer Name    0
+Segment          0
+Country          0
+City             0
+State            0
+Postal Code      0
+Region           0
+Product ID       0
+Category         0
+Sub-Category     0
+Product Name     0
+Sales            0
+Quantity         0
+Discount         0
+Profit           0
+
+Duplicate Records: 0
+
+
+Category-wise Sales:
+Category
+Technology         836154.0330
+Furniture          741999.7953
+Office Supplies    719047.0320
+
+Region-wise Profit:
+Region
+West       108418.4489
+East        91522.7800
+South       46749.4303
+Central     39706.3625
+
+Category-wise Profit:
+Category
+Technology         145454.9481
+Office Supplies    122490.8008
+Furniture           18451.2728
+
+Sub-category Profit:
+Sub-Category
+Tables        -17725.4811
+Bookcases      -3472.5560
+Supplies       -1189.0995
+Fasteners        949.5182
+Machines        3384.7569
+Labels          5546.2540
+Art             6527.7870
+Envelopes       6964.1767
+Furnishings    13059.1436
+Appliances     18138.0054
+Storage        21278.8264
+Chairs         26590.1663
+Binders        30221.7633
+Paper          34053.5693
+Accessories    41936.6357
+Phones         44515.7306
+Copiers        55617.8249
+
+Monthly Sales:
+Year-Month
+2014-01     14236.8950
+2014-02      4519.8920
+2014-03     55691.0090
+2014-04     28295.3450
+2014-05     23648.2870
+2014-06     34595.1276
+2014-07     33946.3930
+2014-08     27909.4685
+2014-09     81777.3508
+2014-10     31453.3930
+2014-11     78628.7167
+2014-12     69545.6205
+2015-01     18174.0756
+2015-02     11951.4110
+2015-03     38726.2520
+2015-04     34195.2085
+2015-05     30131.6865
+2015-06     24797.2920
+2015-07     28765.3250
+2015-08     36898.3322
+2015-09     64595.9180
+2015-10     31404.9235
+2015-11     75972.5635
+2015-12     74919.5212
+2016-01     18542.4910
+2016-02     22978.8150
+2016-03     51715.8750
+2016-04     38750.0390
+2016-05     56987.7280
+2016-06     40344.5340
+2016-07     39261.9630
+2016-08     31115.3743
+2016-09     73410.0249
+2016-10     59687.7450
+2016-11     79411.9658
+2016-12     96999.0430
+2017-01     43971.3740
+2017-02     20301.1334
+2017-03     58872.3528
+2017-04     36521.5361
+2017-05     44261.1102
+2017-06     52981.7257
+2017-07     45264.4160
+2017-08     63120.8880
+2017-09     87866.6520
+2017-10     77776.9232
+2017-11    118447.8250
+2017-12     83829.3188
+Freq: M
+
+Discount-wise Average Profit:
+Discount
+0.00     66.900292
+0.10     96.055074
+0.15     27.288298
+0.20     24.702572
+0.30    -45.679636
+0.32    -88.560656
+0.40   -111.927429
+0.45   -226.646464
+0.50   -310.703456
+0.60    -43.077212
+0.70    -95.874060
+0.80   -101.796797
+
+Top 10 Products by Sales:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.824
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.384
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.480
+HON 5400 Series Task Chairs for Big and Tall                                   21870.576
+GBC DocuBind TL300 Electric Binding System                                     19823.479
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.500
+Hewlett Packard LaserJet 3310 Copier                                           18839.686
+HP Designjet T520 Inkjet Large Format Printer - 24" Color                      18374.895
+GBC DocuBind P400 Electric Binding System                                      17965.068
+High Speed Automatic Electric Letter Opener                                    17030.312
